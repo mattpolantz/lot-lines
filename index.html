@@ -135,7 +135,7 @@
         <div><strong>For guests</strong></div>
         <div>Annotations save automatically</div>
         <div class="actions">
-          <button class="btn secondary" id="btn-tweaks" title="Open Tweaks panel to edit annotations">Tweaks</button>
+          <button class="btn secondary" id="btn-tweaks" title="Open the Annotations panel to edit">Annotations</button>
           <button class="btn secondary" id="btn-upload" title="Load an image from your computer">Load image…</button>
           <button class="btn secondary" id="btn-load" title="Load a saved annotation set (.json)">Load JSON…</button>
           <button class="btn secondary" id="btn-save" title="Download annotations as JSON">Save .json</button>
@@ -151,13 +151,13 @@
       <div class="item"><span class="swatch prop"></span><span>Property line (approximate)</span></div>
       <div class="item"><span class="swatch park">P</span><span>Additional parking</span></div>
       <div class="grow"></div>
-      <div class="note">Click <em>Tweaks</em> to drag points and edit labels.</div>
+      <div class="note">Click <em>Annotations</em> to drag points and edit labels.</div>
     </div>
     <div class="hint">
       Edits persist automatically — drag, refresh, your work is still here.
       Use <strong>Save .json</strong> to back up the current annotation set or move it to another photo;
       <strong>Load…</strong> restores one. To annotate a different photo, drop the new image into the project,
-      duplicate this file, then change the <em>Image file</em> field in Tweaks.
+      duplicate this file, then change the <em>Image file</em> field in Annotations.
     </div>
   </div>
 </div>
@@ -364,7 +364,7 @@ function useTweaks(defaults) {
 // The close button posts __edit_mode_dismissed so the host's toolbar toggle
 // flips off in lockstep; the host echoes __deactivate_edit_mode back which
 // is what actually hides the panel.
-function TweaksPanel({ title = 'Tweaks', noDeckControls = false, children }) {
+function TweaksPanel({ title = 'Annotations', noDeckControls = false, children }) {
   const [open, setOpen] = React.useState(false);
   const dragRef = React.useRef(null);
   const hasDeckStage = React.useMemo(

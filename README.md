@@ -8,7 +8,7 @@ React, the aerial image, and all logic inlined.
 
 Open the GitHub Pages URL for this repo, or double-click `index.html`.
 
-- **Tweaks** — opens the editing panel.
+- **Annotations** — opens the annotations editing panel.
 - **Load image…** — swap in any aerial photo from your computer (stored in
   browser localStorage, ~5 MB cap per browser).
 - **Load JSON… / Save .json** — portable annotation sets to share across
